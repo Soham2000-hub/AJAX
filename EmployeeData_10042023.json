@@ -1,0 +1,36 @@
+[
+  {
+    "Id": 1,
+    "name": "frtt",
+    "DateOfBirth": "2019-03-12",
+    "Gender": "Male",
+    "Designation": "g",
+    "City": "s",
+    "State": "f",
+    "Postcode": "r",
+    "PhoneNumber": 2334455555,
+    "EmailAddress": "gt@gmail.com",
+    "DateOfJoining": "2021-03-12",
+    "TotalExperience": 25,
+    "Remarks": "d",
+    "Department": "QA",
+    "MonthlySalary": 56000.0
+  },
+  {
+    "Id": 2,
+    "name": "s",
+    "DateOfBirth": "2021-05-12",
+    "Gender": "Male",
+    "Designation": "s",
+    "City": "d",
+    "State": "e",
+    "Postcode": "g",
+    "PhoneNumber": 1223344556,
+    "EmailAddress": "fr@gmail.com",
+    "DateOfJoining": "2020-05-12",
+    "TotalExperience": 35,
+    "Remarks": "g",
+    "Department": "QA",
+    "MonthlySalary": 45000.0
+  }
+]
